@@ -2,9 +2,9 @@ export const renascerGleba2 = {
   title: 'Associação Renascer Gleba 2',
   subtitle: 'Extensão curricular · Tecnologia e impacto social',
   period: 'Março – Junho 2026',
-  location: 'Santos/SP',
+  location: 'São Vicente/SP',
   intro:
-    'Entre março e junho de 2026, coordenei dois projetos de extensão curricular na Associação Renascer Gleba 2, em Santos/SP, unindo tecnologia e impacto social.',
+    'Entre março e junho de 2026, coordenei dois projetos de extensão curricular na Associação Renascer Gleba 2, em São Vicente/SP, unindo tecnologia e impacto social.',
   programs: [
     {
       title: 'Capacitação Digital para Adultos',
