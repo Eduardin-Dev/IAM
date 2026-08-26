@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+
+  --color-bg: #0a0b0f;
+  --color-surface: #13151c;
+  --color-surface-2: #191c25;
+  --color-border: #262a36;
+  --color-text: #b8bec9;
+  --color-text-muted: #6b7280;
+  --color-heading: #f5f6f8;
+  --color-accent: #ff8a4c;
+  --color-accent-soft: #ff8a4c22;
+  --color-accent-contrast: #1c1917;
+  --color-success: #28c840;
+  --color-success-soft: #28c84022;
+}
+
+/* Light theme override — toggled via data-theme="light" on <html> */
+[data-theme='light'] {
+  --color-bg: #faf8f5;
+  --color-surface: #f2ede4;
+  --color-surface-2: #ece5d8;
+  --color-border: #e2d9c8;
+  --color-text: #57534e;
+  --color-text-muted: #8a8378;
+  --color-heading: #1c1917;
+  --color-accent: #e8590c;
+  --color-accent-soft: #e8590c1a;
+  --color-accent-contrast: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+::selection {
+  background: var(--color-accent);
+  color: var(--color-accent-contrast);
+}
+
+/* Custom cursor — only enabled on fine-pointer (mouse) devices via CustomCursor.jsx */
+body.custom-cursor,
+body.custom-cursor * {
+  cursor: none !important;
+}
+
+.cursor-dot,
+.cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 100;
+  border-radius: 9999px;
+  will-change: transform;
+  background: #fff;
+  mix-blend-mode: difference;
+}
+
+.cursor-dot {
+  width: 8px;
+  height: 8px;
+  transition: opacity 0.2s ease;
+}
+
+.cursor-dot.cursor-hover {
+  opacity: 0;
+}
+
+.cursor-ring {
+  width: 36px;
+  height: 36px;
+  opacity: 0.9;
+  transition:
+    width 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+    height 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.2s ease;
+}
+
+.cursor-ring.cursor-hover {
+  width: 68px;
+  height: 68px;
+}
+
+.cursor-ring.cursor-active {
+  width: 26px;
+  height: 26px;
+}
+
+.marquee-mask {
+  mask-image: linear-gradient(to right, transparent, black 2%, black 98%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 2%, black 98%, transparent);
+}
