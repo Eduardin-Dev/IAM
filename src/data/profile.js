@@ -5,7 +5,7 @@ export const profile = {
   email: 'eduardo.santos.itpro@gmail.com',
   phone: '(13) 92000-6405',
   summary:
-    'Engenheiro de Software Pleno e Desenvolvedor Full-Stack, construindo software de ponta a ponta — do back-end à interface — com IA aplicada. Experiência consolidada na arquitetura de ecossistemas financeiros e aplicações web de alta performance, com engenharia de APIs RESTful em NestJS, Node.js e TypeORM, aliada ao desenvolvimento de interfaces dinâmicas em React e Next.js com TypeScript. Pós-graduando em Engenharia de Inteligência Artificial Aplicada.',
+    'Engenheiro de Software Pleno e Desenvolvedor Full-Stack com experiência em produto financeiro: checkout, integração de pagamentos, recorrência, comissões e painéis administrativos. No back-end, trabalho com Node.js, NestJS, TypeORM e PostgreSQL em APIs REST. No front-end, uso React, Next.js e TypeScript. Atuo com segurança de aplicações, LGPD e testes automatizados. Curso pós-graduação em Engenharia de Inteligência Artificial Aplicada e uso IA generativa, LLMs e agentes de IA no desenvolvimento, sempre com revisão humana.',
 }
 
 export const competencies = [
@@ -17,17 +17,17 @@ export const competencies = [
   {
     title: 'Backend & Segurança',
     description:
-      'NestJS, Node.js e TypeORM com PostgreSQL. Criptografia, autenticação por tokens, LGPD e segurança de aplicações em rotas críticas.',
+      'NestJS, Node.js e TypeORM com PostgreSQL. Criptografia, autenticação por tokens, LGPD, KYC e segurança de aplicações em rotas críticas.',
   },
   {
     title: 'Frontend & UX',
     description:
-      'Interfaces dinâmicas com React, Next.js e TypeScript. TanStack Query/Table para gestão de estado e dados em tempo real.',
+      'Interfaces dinâmicas com React, Next.js e TypeScript. React Query, Zod e ShadcnUI para gestão de estado, validação e componentes.',
   },
   {
     title: 'IA Aplicada',
     description:
-      'Prompt engineering, automação com LLMs e agentes de IA integrados ao fluxo de desenvolvimento para acelerar entregas e qualidade de código.',
+      'IA generativa, LLMs, agentes de IA e engenharia de prompts integrados ao fluxo de desenvolvimento, sempre com revisão humana.',
   },
   {
     title: 'Fintech & Integrações',
@@ -40,53 +40,64 @@ export const experience = [
   {
     company: 'Bilion',
     role: 'Engenheiro de Software Pleno',
-    period: 'Mar 2025 - Presente',
+    period: '09/2026 – Atual',
+    location: 'Remoto',
     points: [
-      'Arquitetura e engenharia backend de plataforma financeira de alta performance com NestJS, TypeORM e PostgreSQL.',
-      'Desenvolvimento de checkout personalizado com validação internacional (CPF/Passaporte), parcelamento com juros e motor de comissões (afiliados/coprodução).',
-      'Camadas de segurança com criptografia e autenticação por tokens em rotas críticas, incluindo fluxos de primeiro acesso e recuperação de senha.',
-      'Front-end do painel administrativo com Next.js, React, TanStack Table e TanStack Query.',
-      'Testes automatizados com Vitest e Jest, garantindo cobertura e confiabilidade nas entregas.',
+      'Integração de pagamentos com confirmação de eventos na origem e proteção contra processamento duplicado.',
+      'Rotina automática de reconciliação de pedidos parados.',
+      'Autenticação reforçada (hash de senhas e limite de tentativas) e controle de acesso com permissões negadas por padrão em toda a API, com trilha de auditoria.',
+      'Verificação de identidade (KYC) antes de vender, se afiliar ou coproduzir.',
+      'Painéis administrativos de financeiro, afiliados e integrações, e monitoramento de checkout com alertas.',
     ],
   },
   {
-    company: 'PC Com',
-    role: 'Desenvolvedor Full-Stack Júnior',
-    period: '2024 - 2025',
+    company: 'Bilion',
+    role: 'Engenheiro de Software Júnior',
+    period: '10/2025 – 08/2026',
+    location: 'Remoto',
     points: [
-      'Sistema de agendamento de voos panorâmicos com módulo de reservas online e integração com múltiplos gateways de pagamento.',
-      'API REST para sistema de PDV com controle transacional de estoque em tempo real e emissão automatizada de NF-e.',
-      'Solução de Business Intelligence para indústria alimentícia, elevando em 30% a assertividade das projeções de demanda.',
+      'Painel do produtor com produtos, ofertas, cupons, order bump e área de membros, incluindo a versão mobile em mais de 15 telas.',
+      'Juros no parcelamento, cobrança recorrente e relatório de inadimplentes.',
+      'Login sem senha por código enviado ao e-mail e comprovante de reembolso em PDF gerado no servidor.',
+      'Revisão de mais de 35 e-mails transacionais e remoção de dados pessoais dos logs, em adequação à LGPD.',
     ],
   },
   {
-    company: 'ETEC Doutora Ruth Cardoso',
-    role: 'Desenvolvedor Back-end',
-    period: 'Mai 2023 - Nov 2023',
+    company: 'PC Com Soluções em T.I.',
+    role: 'Engenheiro de Software Júnior',
+    period: '02/2024 – 04/2025',
+    location: 'Santos - SP',
     points: [
-      'Reformulação do portal institucional com Strapi (Headless CMS) e Docker para padronização de ambientes.',
-      'Otimização de performance com melhoria de 40% no tempo de resposta da plataforma.',
-      'Atuação em equipe multidisciplinar com metodologia ágil Scrum.',
+      'Sistema de agendamento de voos panorâmicos com reservas online e integração com gateways de pagamento.',
+      'API REST de ponto de venda (PDV) com controle de estoque em tempo real e emissão de NF-e.',
+      'Dashboard de Business Intelligence (BI) que aumentou em 30% a assertividade da previsão de demanda de uma indústria alimentícia.',
     ],
   },
 ]
 
 export const projects = [
   {
-    name: 'Doação Segura',
-    period: '2024',
-    role: 'Projeto autoral - Desenvolvedor Full-Stack',
-    description:
-      'Plataforma de arrecadação emergencial com dashboard analítico público que fornece métricas operacionais e publicação de gastos auditados em tempo real.',
-  },
-  {
     name: 'Associação Renascer - Gleba 2',
-    period: 'Jan 2026',
-    role: 'Educador Digital Voluntário',
+    period: '03/2026 – Atual',
+    role: 'Instrutor de letramento digital (voluntário)',
     description:
-      'Capacitação de jovens e adultos em lógica computacional e ferramentas digitais, com dinâmicas de gamificação e Scrum para acelerar o aprendizado.',
+      'Cursos de capacitação digital para adultos (e-mail, editor de texto, planilhas e design básico) e crianças (lógica de programação em blocos). Material didático produzido com apoio de IA generativa.',
     image: 'renascer-gleba-2.webp',
     link: '/projetos/renascer-gleba-2',
+  },
+  {
+    name: 'ETEC Doutora Ruth Cardoso',
+    period: '05/2023 – 11/2023',
+    role: 'Desenvolvedor Back-end (voluntário)',
+    description:
+      'Primeira versão do site oficial da escola, com Strapi (Headless CMS) e Docker. Otimizações que melhoraram em 40% o tempo de resposta da plataforma.',
+  },
+  {
+    name: 'Doação Segura',
+    period: '2024',
+    role: 'Desenvolvedor Full-Stack (projeto autoral)',
+    description:
+      'Plataforma de arrecadação emergencial em PHP e MySQL, com dashboard público de gastos auditados em tempo real.',
   },
 ]
 
@@ -94,35 +105,39 @@ export const education = [
   {
     course: 'Pós-graduação em Engenharia de Inteligência Artificial Aplicada',
     institution: 'UNIPDS',
-    period: 'Em andamento',
+    period: '08/2026 – 08/2027 (em andamento)',
   },
   {
-    course: 'Superior de Tecnologia em Análise e Desenvolvimento de Sistemas',
+    course: 'Tecnologia em Análise e Desenvolvimento de Sistemas',
     institution: 'Universidade Santa Cecília (Unisanta)',
-    period: 'Conclusão 12/2026',
+    period: '06/2024 – 12/2026',
   },
   {
     course: 'Técnico em Desenvolvimento de Sistemas',
-    institution: 'ETEC Ruth Cardoso',
-    period: '07/2021',
+    institution: 'ETEC Doutora Ruth Cardoso',
+    period: '01/2020 – 07/2021',
   },
   {
     course: 'Ensino Médio Integrado ao Técnico em Eventos',
-    institution: 'Instituto Federal de São Paulo (IFSP) - Campus Cubatão',
-    period: '12/2023',
+    institution: 'IFSP, Campus Cubatão',
+    period: '01/2020 – 12/2023',
   },
 ]
 
 export const skills = {
-  'Linguagens': ['TypeScript', 'JavaScript', 'HTML5', 'CSS3'],
-  'Backend': ['Node.js', 'NestJS', 'TypeORM', 'REST APIs'],
-  'Frontend': ['React', 'Next.js', 'TanStack Query', 'TanStack Table'],
-  'Banco de Dados & Infra': ['PostgreSQL', 'MySQL', 'Docker', 'AWS', 'Git', 'GitHub Actions'],
-  'IA Aplicada': ['Prompt Engineering', 'Agentes de IA', 'Automação com LLMs'],
-  'Testes': ['Vitest', 'Jest'],
+  'Linguagens': ['TypeScript', 'JavaScript', 'SQL'],
+  'Marcação & Estilo': ['HTML', 'CSS'],
+  'Backend': ['Node.js', 'NestJS', 'Express', 'REST APIs', 'TypeORM'],
+  'Frontend': ['React', 'Next.js', 'React Query', 'Zod', 'ShadcnUI'],
+  'Banco de Dados & Infra': ['PostgreSQL', 'MySQL', 'Docker', 'AWS', 'Git', 'GitHub'],
+  'IA Aplicada': ['IA generativa', 'LLMs', 'Agentes de IA', 'Engenharia de prompts'],
+  'Segurança': ['Segurança de aplicações', 'LGPD', 'KYC'],
+  'Testes': ['Jest', 'Vitest'],
+  'Metodologias': ['Scrum', 'Kanban'],
 }
 
 export const languages = [
   { name: 'Português', level: 'Nativo' },
-  { name: 'Inglês', level: 'Técnico' },
+  { name: 'Inglês', level: 'Técnico (leitura de documentação)' },
+  { name: 'Espanhol', level: 'Básico' },
 ]

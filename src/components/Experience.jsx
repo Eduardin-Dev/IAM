@@ -32,6 +32,9 @@ function JobEntry({ job }) {
         </h3>
         <span className="font-mono text-xs text-text-muted">{job.period}</span>
       </div>
+      {job.location && (
+        <p className="mt-1 text-xs text-text-muted">{job.location}</p>
+      )}
       <ul ref={listRef} className="mt-3 space-y-2">
         {visiblePoints.map((point, i) => (
           <li
@@ -65,7 +68,7 @@ export default function Experience() {
       </h2>
       <div className="space-y-10 border-l border-border pl-8">
         {experience.map((job) => (
-          <JobEntry key={job.company} job={job} />
+          <JobEntry key={`${job.company}-${job.period}`} job={job} />
         ))}
       </div>
     </section>
