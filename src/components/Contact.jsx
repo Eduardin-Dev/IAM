@@ -6,7 +6,7 @@ export default function Contact() {
 
   return (
     <section id="contact" ref={ref} className="mx-auto max-w-5xl px-6 py-24 text-center">
-      <h2 className="reveal mb-4 font-mono text-sm uppercase tracking-widest text-accent">
+      <h2 className="reveal mb-1 font-mono text-sm uppercase tracking-widest text-accent">
         Contato
       </h2>
       <p className="reveal mb-8 text-2xl font-medium text-heading sm:text-3xl">
@@ -19,7 +19,6 @@ export default function Contact() {
         >
           {profile.email}
         </a>
-        <span>{profile.phone}</span>
         <span>{profile.location}</span>
       </div>
     </section>
