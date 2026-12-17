@@ -29,20 +29,24 @@ export const renascerGleba2 = {
     'Os dois projetos reforçaram meu compromisso com a democratização do acesso à tecnologia e me deram experiência prática em ensino, mediação pedagógica e desenvolvimento de conteúdo educacional.',
   gallery: [
     {
+      src: 'ong1.jpeg',
+      alt: 'Entrega de certificados para turma de crianças e adolescentes',
+    },
+    {
+      src: 'ong2.jpeg',
+      alt: 'Turma de crianças com certificados de conclusão do curso',
+    },
+    {
+      src: 'ong3.jpeg',
+      alt: 'Entrega de certificados para turma de jovens e adultos',
+    },
+    {
       src: 'oficina-adultos.jpg',
       alt: 'Oficina de capacitação digital com adultos da comunidade',
     },
     {
       src: 'equipe-adultos.jpg',
-      alt: 'Turma de adultos ao final do módulo de capacitação digital',
-    },
-    {
-      src: 'turma-criancas-1.jpg',
-      alt: 'Turma de crianças e adolescentes no projeto de alfabetização digital',
-    },
-    {
-      src: 'turma-criancas-2.jpg',
-      alt: 'Mostra pública de jogos e animações desenvolvidos pelos alunos',
+      alt: 'Equipe de alunos adultos na associação',
     },
   ],
 }

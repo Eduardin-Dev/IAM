@@ -40,20 +40,23 @@ html {
 
 ::-webkit-scrollbar {
   width: 8px;
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='24' viewBox='0 0 20 24'%3E%3Cpath d='M2.2 0L2.2 19.5 6.6 14.9 10.3 22.6 13.3 21.3 9.6 13.6 15.8 13.6Z' fill='%23000' stroke='%23fff' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E") 2 2, default;
 }
 
 ::-webkit-scrollbar-track {
   background: var(--color-surface);
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='24' viewBox='0 0 20 24'%3E%3Cpath d='M2.2 0L2.2 19.5 6.6 14.9 10.3 22.6 13.3 21.3 9.6 13.6 15.8 13.6Z' fill='%23000' stroke='%23fff' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E") 2 2, default;
 }
 
 ::-webkit-scrollbar-thumb {
   background: var(--color-accent);
   border-radius: 9999px;
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='24' viewBox='0 0 20 24'%3E%3Cpath d='M2.2 0L2.2 19.5 6.6 14.9 10.3 22.6 13.3 21.3 9.6 13.6 15.8 13.6Z' fill='%23000' stroke='%23fff' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E") 2 2, default;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--color-accent-contrast);
   background: color-mix(in srgb, var(--color-accent) 80%, white);
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='24' viewBox='0 0 20 24'%3E%3Cpath d='M2.2 0L2.2 19.5 6.6 14.9 10.3 22.6 13.3 21.3 9.6 13.6 15.8 13.6Z' fill='%23000' stroke='%23fff' stroke-width='1.5' stroke-linejoin='round'/%3E%3C/svg%3E") 2 2, default;
 }
 
 body {
