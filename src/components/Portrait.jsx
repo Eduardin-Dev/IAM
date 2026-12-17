@@ -1,4 +1,4 @@
-import eduardoPhoto from '../assets/eduardo.jpg'
+import eduardoPhoto from '../assets/eduardo.png'
 
 export default function Portrait({ className = '' }) {
   return (
