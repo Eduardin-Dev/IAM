@@ -2,7 +2,7 @@ const socials = [
   { label: '{GitHub}', href: 'https://github.com/Eduardin-Dev' },
   {
     label: '{LinkedIn}',
-    href: 'https://www.linkedin.com/in/eduardo-adriano-dos-santos-301a721a8',
+    href: 'https://www.linkedin.com/in/eduardo-adriano-dev',
   },
   { label: '{Email}', href: 'mailto:eduardo.santos.itpro@gmail.com' },
 ]

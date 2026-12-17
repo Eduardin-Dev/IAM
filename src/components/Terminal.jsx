@@ -13,11 +13,11 @@ export default function Terminal({ className = '' }) {
         <p className="text-text-muted">
           <span className="text-accent">~</span> $ whoami
         </p>
-        <p className="text-text">Engenheiro de Software Full-Stack</p>
+        <p className="text-text">Engenheiro de Software Pleno</p>
         <p className="text-text-muted">
           <span className="text-accent">~</span> $ ls stack/
         </p>
-        <p className="text-text">React · NestJS · Node.js · PHP</p>
+        <p className="text-text">TypeScript · NestJS · React · Next.js</p>
         <p className="text-text-muted">
           <span className="text-accent">~</span> $ cat status.txt
         </p>

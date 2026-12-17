@@ -1,143 +1,143 @@
 export const profile = {
   name: 'Eduardo Adriano dos Santos',
-  role: 'Engenheiro de Software & Desenvolvedor Full-Stack',
+  role: 'Engenheiro de Software Pleno & Desenvolvedor Full-Stack',
   location: 'São Paulo - SP',
   email: 'eduardo.santos.itpro@gmail.com',
   phone: '(13) 92000-6405',
   summary:
-    'Engenheiro de Software e Desenvolvedor Full-Stack com trajetória consolidada na arquitetura de ecossistemas financeiros e aplicações web de alta performance. Experiente na engenharia de APIs RESTful utilizando NestJS, Node.js e PHP, aliada ao desenvolvimento de interfaces dinâmicas em React e Next.js. Profissional focado em escalabilidade e governança técnica, aplicando rigorosamente as cerimônias do Scrum para converter requisitos complexos em soluções tecnológicas de alto impacto.',
+    'Engenheiro de Software Pleno e Desenvolvedor Full-Stack com experiência em produto financeiro: checkout, integração de pagamentos, recorrência, comissões e painéis administrativos. No back-end, trabalho com Node.js, NestJS, TypeORM e PostgreSQL em APIs REST. No front-end, uso React, Next.js e TypeScript. Atuo com segurança de aplicações, LGPD e testes automatizados. Curso pós-graduação em Engenharia de Inteligência Artificial Aplicada e uso IA generativa, LLMs e agentes de IA no desenvolvimento, sempre com revisão humana.',
 }
 
 export const competencies = [
   {
     title: 'Engenharia de Software',
     description:
-      'Arquitetura Full-Stack, design de APIs escaláveis e governança do ciclo de vida de software.',
+      'Arquitetura Full-Stack, design de APIs escaláveis e governança do ciclo de vida de software com foco em qualidade e testes automatizados.',
   },
   {
     title: 'Backend & Segurança',
     description:
-      'Domínio em NestJS, Node.js e PHP, com foco em criptografia, tokens de autenticação e persistência via ORM.',
+      'NestJS, Node.js e TypeORM com PostgreSQL. Criptografia, autenticação por tokens, LGPD, KYC e segurança de aplicações em rotas críticas.',
   },
   {
     title: 'Frontend & UX',
     description:
-      'Engenharia de interfaces dinâmicas com React e Next.js, utilizando TypeScript, ShadcnUI e gestão rigorosa de estados.',
+      'Interfaces dinâmicas com React, Next.js e TypeScript. React Query, Zod e ShadcnUI para gestão de estado, validação e componentes.',
   },
   {
-    title: 'Dados & Analytics',
+    title: 'IA Aplicada',
     description:
-      'Implementação de soluções de Business Intelligence, modelagem relacional de dados e otimização de performance transacional.',
+      'IA generativa, LLMs, agentes de IA e engenharia de prompts integrados ao fluxo de desenvolvimento, sempre com revisão humana.',
   },
   {
     title: 'Fintech & Integrações',
     description:
-      'Desenvolvimento de checkout, integração de gateways de pagamento e motores complexos para faturamento e comissionamento.',
+      'Checkout de pagamentos, integração com gateways, recorrência, faturamento e motores de comissionamento em plataformas financeiras.',
   },
 ]
 
 export const experience = [
   {
     company: 'Bilion',
-    role: 'Desenvolvedor Full-Stack',
-    period: '2025',
+    role: 'Engenheiro de Software Pleno',
+    period: '09/2026 – Atual',
+    location: 'Remoto',
     points: [
-      'Atuação na arquitetura técnica e engenharia backend de uma plataforma financeira e de infoprodutos focada em alta performance e escalabilidade.',
-      'Mapeamento de endpoints com NestJS e TypeORM, aprimorando rotas de requisições, paginação e persistência em banco de dados.',
-      'Camadas de segurança com criptografia e autenticação por tokens em rotas críticas, tratando fluxos de primeiro acesso e recuperação de senha via AuthStore.',
-      'Checkout personalizado com validação dinâmica internacional (CPF/Passaporte), parcelamento complexo com juros e motor de relatórios de comissões (afiliados/coprodução).',
+      'Integração de pagamentos com confirmação de eventos na origem e proteção contra processamento duplicado.',
+      'Rotina automática de reconciliação de pedidos parados.',
+      'Autenticação reforçada (hash de senhas e limite de tentativas) e controle de acesso com permissões negadas por padrão em toda a API, com trilha de auditoria.',
+      'Verificação de identidade (KYC) antes de vender, se afiliar ou coproduzir.',
+      'Painéis administrativos de financeiro, afiliados e integrações, e monitoramento de checkout com alertas.',
     ],
   },
   {
-    company: 'PC Com',
-    role: 'Desenvolvedor Full-Stack Júnior',
-    period: '2024 - 2025',
+    company: 'Bilion',
+    role: 'Engenheiro de Software Júnior',
+    period: '10/2025 – 08/2026',
+    location: 'Remoto',
     points: [
-      'Engenharia de ponta a ponta de sistema de agendamento de voos panorâmicos, com módulo de reservas online e integração com múltiplos gateways de pagamento.',
-      'API REST para sistema de PDV com controle transacional de estoque em tempo real e emissão automatizada de NF-e.',
-      'Solução customizada de Business Intelligence para indústria alimentícia, elevando em 30% a assertividade das projeções de demanda.',
+      'Painel do produtor com produtos, ofertas, cupons, order bump e área de membros, incluindo a versão mobile em mais de 15 telas.',
+      'Juros no parcelamento, cobrança recorrente e relatório de inadimplentes.',
+      'Login sem senha por código enviado ao e-mail e comprovante de reembolso em PDF gerado no servidor.',
+      'Revisão de mais de 35 e-mails transacionais e remoção de dados pessoais dos logs, em adequação à LGPD.',
     ],
   },
   {
-    company: 'ETEC Doutora Ruth Cardoso',
-    role: 'Desenvolvedor Back-end',
-    period: 'Mai 2023 - Nov 2023',
+    company: 'PC Com Soluções em T.I.',
+    role: 'Engenheiro de Software Júnior',
+    period: '02/2024 – 04/2025',
+    location: 'Santos - SP',
     points: [
-      'Reformulação completa do portal institucional com Strapi (Headless CMS) e Docker para padronização de ambientes.',
-      'Otimização de performance com melhoria de 40% no tempo de resposta da plataforma.',
-      'Atuação em equipe multidisciplinar seguindo as cerimônias e práticas da metodologia ágil Scrum.',
+      'Sistema de agendamento de voos panorâmicos com reservas online e integração com gateways de pagamento.',
+      'API REST de ponto de venda (PDV) com controle de estoque em tempo real e emissão de NF-e.',
+      'Dashboard de Business Intelligence (BI) que aumentou em 30% a assertividade da previsão de demanda de uma indústria alimentícia.',
     ],
   },
 ]
 
 export const projects = [
   {
-    name: 'Doação Segura',
-    period: '2024',
-    role: 'Projeto autoral - Desenvolvedor Full-Stack',
-    description:
-      'Plataforma de arrecadação emergencial utilizando PHP e MySQL, com dashboard analítico público que fornece métricas operacionais e publicação de gastos auditados em tempo real.',
-  },
-  {
     name: 'Associação Renascer - Gleba 2',
-    period: 'Jan 2026',
-    role: 'Educador Digital Voluntário',
+    period: '03/2026 – Atual',
+    role: 'Instrutor de letramento digital (voluntário)',
     description:
-      'Facilitação e capacitação técnica de jovens e adultos em lógica computacional e ferramentas digitais, com dinâmicas de gamificação e Scrum para acelerar o aprendizado.',
+      'Cursos de capacitação digital para adultos (e-mail, editor de texto, planilhas e design básico) e crianças (lógica de programação em blocos). Material didático produzido com apoio de IA generativa.',
     image: 'renascer-gleba-2.webp',
     link: '/projetos/renascer-gleba-2',
+  },
+  {
+    name: 'ETEC Doutora Ruth Cardoso',
+    period: '05/2023 – 11/2023',
+    role: 'Desenvolvedor Back-end (voluntário)',
+    description:
+      'Primeira versão do site oficial da escola, com Strapi (Headless CMS) e Docker. Otimizações que melhoraram em 40% o tempo de resposta da plataforma.',
+  },
+  {
+    name: 'Doação Segura',
+    period: '2024',
+    role: 'Desenvolvedor Full-Stack (projeto autoral)',
+    description:
+      'Plataforma de arrecadação emergencial em PHP e MySQL, com dashboard público de gastos auditados em tempo real.',
   },
 ]
 
 export const education = [
   {
-    course: 'Superior de Tecnologia em Análise e Desenvolvimento de Sistemas',
+    course: 'Pós-graduação em Engenharia de Inteligência Artificial Aplicada',
+    institution: 'UNIPDS',
+    period: '08/2026 – 08/2027 (em andamento)',
+  },
+  {
+    course: 'Tecnologia em Análise e Desenvolvimento de Sistemas',
     institution: 'Universidade Santa Cecília (Unisanta)',
-    period: 'Conclusão 12/2026',
+    period: '06/2024 – 12/2026',
   },
   {
     course: 'Técnico em Desenvolvimento de Sistemas',
-    institution: 'ETEC Ruth Cardoso',
-    period: '07/2021',
+    institution: 'ETEC Doutora Ruth Cardoso',
+    period: '01/2020 – 07/2021',
   },
   {
     course: 'Ensino Médio Integrado ao Técnico em Eventos',
-    institution: 'Instituto Federal de São Paulo (IFSP) - Campus Cubatão',
-    period: '12/2023',
+    institution: 'IFSP, Campus Cubatão',
+    period: '01/2020 – 12/2023',
   },
 ]
 
 export const skills = {
-  'Linguagens & Frameworks': [
-    'JavaScript',
-    'TypeScript',
-    'React',
-    'Next.js',
-    'Node.js',
-    'NestJS',
-    'PHP',
-    'C#',
-    'Express',
-    'jQuery',
-  ],
-  'Bancos de Dados & ORM': ['MySQL', 'PostgreSQL', 'TypeORM', 'Xano', 'MER'],
-  'Infraestrutura & Ferramentas': [
-    'AWS',
-    'Docker',
-    'Git',
-    'GitHub',
-    'ClickUp',
-    'Strapi',
-    'ShadcnUI',
-    'Zod',
-    'React Query',
-  ],
-  'Notificações & CRM': ['Brevo', 'ActiveCampaign'],
-  Metodologias: ['Scrum', 'Kanban'],
+  'Linguagens': ['TypeScript', 'JavaScript', 'SQL'],
+  'Marcação & Estilo': ['HTML', 'CSS'],
+  'Backend': ['Node.js', 'NestJS', 'Express', 'REST APIs', 'TypeORM'],
+  'Frontend': ['React', 'Next.js', 'React Query', 'Zod', 'ShadcnUI'],
+  'Banco de Dados & Infra': ['PostgreSQL', 'MySQL', 'Docker', 'AWS', 'Git', 'GitHub'],
+  'IA Aplicada': ['IA generativa', 'LLMs', 'Agentes de IA', 'Engenharia de prompts'],
+  'Segurança': ['Segurança de aplicações', 'LGPD', 'KYC'],
+  'Testes': ['Jest', 'Vitest'],
+  'Metodologias': ['Scrum', 'Kanban'],
 }
 
 export const languages = [
   { name: 'Português', level: 'Nativo' },
-  { name: 'Inglês', level: 'Técnico' },
+  { name: 'Inglês', level: 'Técnico (leitura de documentação)' },
   { name: 'Espanhol', level: 'Básico' },
 ]
